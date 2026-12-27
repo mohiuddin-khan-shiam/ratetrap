@@ -9,7 +9,7 @@ defmodule RateTrap.Policy do
   @doc """
   Default monotonic clock returning milliseconds via `:erlang.monotonic_time/1`.
   """
-  @spec default_clock() -> clock()
+  @spec default_clock() :: clock()
   def default_clock do
     fn -> :erlang.monotonic_time(:millisecond) end
   end
@@ -19,7 +19,7 @@ defmodule RateTrap.Policy do
 
   Treats `:error` and `{:error, _}` return values as failures.
   """
-  @spec default_failure_predicate() -> failure_predicate()
+  @spec default_failure_predicate() :: failure_predicate()
   def default_failure_predicate do
     fn
       :error -> true
