@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "ratetrap: Fault-tolerant Elixir/OTP rate limiter and circuit breaker"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Shiam
+    given-names: S. M. Mohiuddin Khan
+version: 0.1.0
+date-released: 2026-12-27
+license: MIT
