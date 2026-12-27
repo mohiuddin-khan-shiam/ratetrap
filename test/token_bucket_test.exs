@@ -30,6 +30,7 @@ defmodule RateTrap.TokenBucketTest do
 
     # Advancing 500ms yields 0.5 tokens — still insufficient for cost 1.
     advance.(500)
+
     assert {:error, :rate_limited, %{remaining: r_half, retry_after_ms: 500}} =
              TokenBucket.check(pid, "user:1")
 
